@@ -1,0 +1,23 @@
+#
+source ~/.aliases.csh
+
+#source scripts to initialize CAD tools
+source /tools/software/synopsys/setup.csh
+source /tools/software/cadence/setup.csh
+source /tools/software/siemens/setup.csh
+
+# Cannot load vcs and vcs-mx at the same time. Pick one or the other below
+# Before launcing VCS, run the following:
+ source /tools/software/synopsys/vcs/latest/bin/environ.csh
+# Before launcing VCS-MX, run the following:
+# source /tools/software/synopsys/vcs-mx/latest/bin/environ.cshk
+
+#setenv TERM linux
+setenv PATH "$PATH":/tools/matlab/r2019a/bin:/usr/apps/bin
+setenv PATH "${PATH}:$SYNOPSYS/icc/latest/bin"
+setenv PATH "${PATH}:/nethome/vsathe7/git/misc_scripts/bin"
+
+#Variable definitions needed by scripts
+setenv PDKS_CADENCE "/tools/pdk/designkits/tsmc"
+
+umask 002
