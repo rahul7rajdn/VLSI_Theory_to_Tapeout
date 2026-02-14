@@ -1,0 +1,80 @@
+Inputs:
+Mode: 2'h00
+x: 18'h3e000
+y: 18'h3e000
+z: 18'h3e6df
+Outputs:
+x: 18'h3d297
+y: 18'h3fffd
+z: 18'h0
+
+Inputs:
+Mode: 2'h00
+x: 18'h02000
+y: 18'h02000
+z: 18'h3e6df
+Outputs:
+x: 18'h2d6c
+y: 18'h1
+z: 18'h0
+
+Inputs:
+Mode: 2'h00
+x: 18'h3e000
+y: 18'h02000
+z: 18'h3e6df
+Outputs:
+x: 18'h3ffff
+y: 18'h2d69
+z: 18'h0
+
+Inputs:
+Mode: 2'h00
+x: 18'h02000
+y: 18'h3e000
+z: 18'h3e6df
+Outputs:
+x: 18'h2
+y: 18'h3d294
+z: 18'h0
+
+Inputs:
+Mode: 2'h00
+x: 18'h02000
+y: 18'h02000
+z: 18'h3b49a
+Outputs:
+x: 18'h3fffd
+y: 18'h3d297
+z: 18'h1
+
+Inputs:
+Mode: 2'h00
+x: 18'h3e000
+y: 18'h02000
+z: 18'h3b49a
+Outputs:
+x: 18'h2d69
+y: 18'h3ffff
+z: 18'h1
+
+Inputs:
+Mode: 2'h00
+x: 18'h3e000
+y: 18'h3e000
+z: 18'h3b49a
+Outputs:
+x: 18'h1
+y: 18'h2d6c
+z: 18'h1
+
+Inputs:
+Mode: 2'h00
+x: 18'h02000
+y: 18'h3e000
+z: 18'h3b49a
+Outputs:
+x: 18'h3d294
+y: 18'h2
+z: 18'h1
+

@@ -1,0 +1,396 @@
+****************************************
+Report : clock timing
+        -type skew
+        -verbose
+        -nworst 10
+        -setup
+Design : cordic_wrapper_5
+Version: W-2024.09
+Date   : Wed Nov 13 13:06:31 2024
+****************************************
+Information: Timer using 'CRPR'. (TIM-050)
+
+  Mode: func1
+  Clock: clk
+
+  Startpoint: cordic_driver_0/lfsr_0/r_lfsr_data_reg_3_/CP (rising edge-triggered flip-flop) (corner: wc)
+  Endpoint: cordic_driver_0/r_state_reg_0_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/i_clk (lfsr_NUM_BITS49)   0.1074    0.0000    0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/CLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/CP (CKLNQD8)   0.1098   0.0081   0.2832 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/Q (CKLNQD8)   0.1072   0.1685   0.4517 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/ENCLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1072   0.0000   0.4517 r
+  cordic_driver_0/lfsr_0/r_lfsr_data_reg_3_/CP (DFCSNQD1)   0.1073   0.0021   0.4538 r
+  ------------------------------------------------------------------------------------
+  total startpoint clock latency                                     0.4538
+
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0340    0.0340 r
+  U171/A2 (AN2D0)                                  0.0887    0.0004    0.0344 r
+  U171/Z (AN2D0)                                   0.0926    0.0875    0.1219 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1219 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.0782    0.2001 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2001 r
+  cordic_driver_0/r_state_reg_0_/CP (DFCNQD2)      0.1095    0.0032    0.2033 r
+  ------------------------------------------------------------------------------------
+  total endpoint clock latency                                       0.2033
+
+  ------------------------------------------------------------------------------------
+  startpoint clock latency                                           0.4538
+  endpoint clock latency                                             -0.2033
+  clock reconvergence pessimism                                      -0.0750
+  ------------------------------------------------------------------------------------
+  skew                                                               0.1754
+  Startpoint: cordic_driver_0/lfsr_0/r_lfsr_data_reg_2_/CP (rising edge-triggered flip-flop) (corner: wc)
+  Endpoint: cordic_driver_0/r_state_reg_0_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/i_clk (lfsr_NUM_BITS49)   0.1074    0.0000    0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/CLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/CP (CKLNQD8)   0.1098   0.0081   0.2832 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/Q (CKLNQD8)   0.1072   0.1685   0.4517 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/ENCLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1072   0.0000   0.4517 r
+  cordic_driver_0/lfsr_0/r_lfsr_data_reg_2_/CP (DFCSNQD1)   0.1078   0.0021   0.4538 r
+  ------------------------------------------------------------------------------------
+  total startpoint clock latency                                     0.4538
+
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0340    0.0340 r
+  U171/A2 (AN2D0)                                  0.0887    0.0004    0.0344 r
+  U171/Z (AN2D0)                                   0.0926    0.0875    0.1219 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1219 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.0782    0.2001 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2001 r
+  cordic_driver_0/r_state_reg_0_/CP (DFCNQD2)      0.1095    0.0032    0.2033 r
+  ------------------------------------------------------------------------------------
+  total endpoint clock latency                                       0.2033
+
+  ------------------------------------------------------------------------------------
+  startpoint clock latency                                           0.4538
+  endpoint clock latency                                             -0.2033
+  clock reconvergence pessimism                                      -0.0750
+  ------------------------------------------------------------------------------------
+  skew                                                               0.1754
+  Startpoint: cordic_driver_0/lfsr_0/r_lfsr_data_reg_27_/CP (rising edge-triggered flip-flop) (corner: wc)
+  Endpoint: cordic_driver_0/r_state_reg_0_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/i_clk (lfsr_NUM_BITS49)   0.1074    0.0000    0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/CLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/CP (CKLNQD8)   0.1098   0.0081   0.2832 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/Q (CKLNQD8)   0.1072   0.1685   0.4517 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/ENCLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1072   0.0000   0.4517 r
+  cordic_driver_0/lfsr_0/r_lfsr_data_reg_27_/CP (DFCSNQD1)   0.1077   0.0021   0.4538 r
+  ------------------------------------------------------------------------------------
+  total startpoint clock latency                                     0.4538
+
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0340    0.0340 r
+  U171/A2 (AN2D0)                                  0.0887    0.0004    0.0344 r
+  U171/Z (AN2D0)                                   0.0926    0.0875    0.1219 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1219 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.0782    0.2001 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2001 r
+  cordic_driver_0/r_state_reg_0_/CP (DFCNQD2)      0.1095    0.0032    0.2033 r
+  ------------------------------------------------------------------------------------
+  total endpoint clock latency                                       0.2033
+
+  ------------------------------------------------------------------------------------
+  startpoint clock latency                                           0.4538
+  endpoint clock latency                                             -0.2033
+  clock reconvergence pessimism                                      -0.0750
+  ------------------------------------------------------------------------------------
+  skew                                                               0.1754
+  Startpoint: cordic_driver_0/lfsr_0/r_lfsr_data_reg_33_/CP (rising edge-triggered flip-flop) (corner: wc)
+  Endpoint: cordic_driver_0/r_state_reg_0_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/i_clk (lfsr_NUM_BITS49)   0.1074    0.0000    0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/CLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/CP (CKLNQD8)   0.1098   0.0081   0.2832 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/Q (CKLNQD8)   0.1072   0.1685   0.4517 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/ENCLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1072   0.0000   0.4517 r
+  cordic_driver_0/lfsr_0/r_lfsr_data_reg_33_/CP (DFCSNQD1)   0.1078   0.0021   0.4538 r
+  ------------------------------------------------------------------------------------
+  total startpoint clock latency                                     0.4538
+
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0340    0.0340 r
+  U171/A2 (AN2D0)                                  0.0887    0.0004    0.0344 r
+  U171/Z (AN2D0)                                   0.0926    0.0875    0.1219 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1219 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.0782    0.2001 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2001 r
+  cordic_driver_0/r_state_reg_0_/CP (DFCNQD2)      0.1095    0.0032    0.2033 r
+  ------------------------------------------------------------------------------------
+  total endpoint clock latency                                       0.2033
+
+  ------------------------------------------------------------------------------------
+  startpoint clock latency                                           0.4538
+  endpoint clock latency                                             -0.2033
+  clock reconvergence pessimism                                      -0.0750
+  ------------------------------------------------------------------------------------
+  skew                                                               0.1754
+  Startpoint: cordic_driver_0/lfsr_0/r_lfsr_data_reg_37_/CP (rising edge-triggered flip-flop) (corner: wc)
+  Endpoint: cordic_driver_0/r_state_reg_0_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/i_clk (lfsr_NUM_BITS49)   0.1074    0.0000    0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/CLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/CP (CKLNQD8)   0.1098   0.0081   0.2832 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/Q (CKLNQD8)   0.1072   0.1685   0.4517 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/ENCLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1072   0.0000   0.4517 r
+  cordic_driver_0/lfsr_0/r_lfsr_data_reg_37_/CP (DFCSNQD1)   0.1071   0.0021   0.4538 r
+  ------------------------------------------------------------------------------------
+  total startpoint clock latency                                     0.4538
+
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0340    0.0340 r
+  U171/A2 (AN2D0)                                  0.0887    0.0004    0.0344 r
+  U171/Z (AN2D0)                                   0.0926    0.0875    0.1219 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1219 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.0782    0.2001 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2001 r
+  cordic_driver_0/r_state_reg_0_/CP (DFCNQD2)      0.1095    0.0032    0.2033 r
+  ------------------------------------------------------------------------------------
+  total endpoint clock latency                                       0.2033
+
+  ------------------------------------------------------------------------------------
+  startpoint clock latency                                           0.4538
+  endpoint clock latency                                             -0.2033
+  clock reconvergence pessimism                                      -0.0750
+  ------------------------------------------------------------------------------------
+  skew                                                               0.1754
+  Startpoint: cordic_driver_0/lfsr_0/r_lfsr_data_reg_39_/CP (rising edge-triggered flip-flop) (corner: wc)
+  Endpoint: cordic_driver_0/r_state_reg_0_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/i_clk (lfsr_NUM_BITS49)   0.1074    0.0000    0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/CLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/CP (CKLNQD8)   0.1098   0.0081   0.2832 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/Q (CKLNQD8)   0.1072   0.1685   0.4517 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/ENCLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1072   0.0000   0.4517 r
+  cordic_driver_0/lfsr_0/r_lfsr_data_reg_39_/CP (DFCSNQD1)   0.1071   0.0021   0.4538 r
+  ------------------------------------------------------------------------------------
+  total startpoint clock latency                                     0.4538
+
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0340    0.0340 r
+  U171/A2 (AN2D0)                                  0.0887    0.0004    0.0344 r
+  U171/Z (AN2D0)                                   0.0926    0.0875    0.1219 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1219 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.0782    0.2001 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2001 r
+  cordic_driver_0/r_state_reg_0_/CP (DFCNQD2)      0.1095    0.0032    0.2033 r
+  ------------------------------------------------------------------------------------
+  total endpoint clock latency                                       0.2033
+
+  ------------------------------------------------------------------------------------
+  startpoint clock latency                                           0.4538
+  endpoint clock latency                                             -0.2033
+  clock reconvergence pessimism                                      -0.0750
+  ------------------------------------------------------------------------------------
+  skew                                                               0.1754
+  Startpoint: cordic_driver_0/lfsr_0/r_lfsr_data_reg_31_/CP (rising edge-triggered flip-flop) (corner: wc)
+  Endpoint: cordic_driver_0/r_state_reg_0_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/i_clk (lfsr_NUM_BITS49)   0.1074    0.0000    0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/CLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/CP (CKLNQD8)   0.1098   0.0081   0.2832 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/Q (CKLNQD8)   0.1072   0.1685   0.4517 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/ENCLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1072   0.0000   0.4517 r
+  cordic_driver_0/lfsr_0/r_lfsr_data_reg_31_/CP (DFCSNQD1)   0.1077   0.0021   0.4538 r
+  ------------------------------------------------------------------------------------
+  total startpoint clock latency                                     0.4538
+
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0340    0.0340 r
+  U171/A2 (AN2D0)                                  0.0887    0.0004    0.0344 r
+  U171/Z (AN2D0)                                   0.0926    0.0875    0.1219 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1219 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.0782    0.2001 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2001 r
+  cordic_driver_0/r_state_reg_0_/CP (DFCNQD2)      0.1095    0.0032    0.2033 r
+  ------------------------------------------------------------------------------------
+  total endpoint clock latency                                       0.2033
+
+  ------------------------------------------------------------------------------------
+  startpoint clock latency                                           0.4538
+  endpoint clock latency                                             -0.2033
+  clock reconvergence pessimism                                      -0.0750
+  ------------------------------------------------------------------------------------
+  skew                                                               0.1754
+  Startpoint: cordic_driver_0/lfsr_0/r_lfsr_data_reg_30_/CP (rising edge-triggered flip-flop) (corner: wc)
+  Endpoint: cordic_driver_0/r_state_reg_0_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/i_clk (lfsr_NUM_BITS49)   0.1074    0.0000    0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/CLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/CP (CKLNQD8)   0.1098   0.0081   0.2832 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/Q (CKLNQD8)   0.1072   0.1685   0.4517 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/ENCLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1072   0.0000   0.4517 r
+  cordic_driver_0/lfsr_0/r_lfsr_data_reg_30_/CP (DFCSNQD1)   0.1077   0.0021   0.4538 r
+  ------------------------------------------------------------------------------------
+  total startpoint clock latency                                     0.4538
+
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0340    0.0340 r
+  U171/A2 (AN2D0)                                  0.0887    0.0004    0.0344 r
+  U171/Z (AN2D0)                                   0.0926    0.0875    0.1219 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1219 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.0782    0.2001 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2001 r
+  cordic_driver_0/r_state_reg_0_/CP (DFCNQD2)      0.1095    0.0032    0.2033 r
+  ------------------------------------------------------------------------------------
+  total endpoint clock latency                                       0.2033
+
+  ------------------------------------------------------------------------------------
+  startpoint clock latency                                           0.4538
+  endpoint clock latency                                             -0.2033
+  clock reconvergence pessimism                                      -0.0750
+  ------------------------------------------------------------------------------------
+  skew                                                               0.1754
+  Startpoint: cordic_driver_0/lfsr_0/r_lfsr_data_reg_32_/CP (rising edge-triggered flip-flop) (corner: wc)
+  Endpoint: cordic_driver_0/r_state_reg_0_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/i_clk (lfsr_NUM_BITS49)   0.1074    0.0000    0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/CLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/CP (CKLNQD8)   0.1098   0.0081   0.2832 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/Q (CKLNQD8)   0.1072   0.1685   0.4517 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/ENCLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1072   0.0000   0.4517 r
+  cordic_driver_0/lfsr_0/r_lfsr_data_reg_32_/CP (DFCSNQD1)   0.1077   0.0021   0.4538 r
+  ------------------------------------------------------------------------------------
+  total startpoint clock latency                                     0.4538
+
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0340    0.0340 r
+  U171/A2 (AN2D0)                                  0.0887    0.0004    0.0344 r
+  U171/Z (AN2D0)                                   0.0926    0.0875    0.1219 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1219 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.0782    0.2001 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2001 r
+  cordic_driver_0/r_state_reg_0_/CP (DFCNQD2)      0.1095    0.0032    0.2033 r
+  ------------------------------------------------------------------------------------
+  total endpoint clock latency                                       0.2033
+
+  ------------------------------------------------------------------------------------
+  startpoint clock latency                                           0.4538
+  endpoint clock latency                                             -0.2033
+  clock reconvergence pessimism                                      -0.0750
+  ------------------------------------------------------------------------------------
+  skew                                                               0.1754
+  Startpoint: cordic_driver_0/lfsr_0/r_lfsr_data_reg_4_/CP (rising edge-triggered flip-flop) (corner: wc)
+  Endpoint: cordic_driver_0/r_state_reg_0_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/i_clk (lfsr_NUM_BITS49)   0.1074    0.0000    0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/CLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1074   0.0000   0.2751 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/CP (CKLNQD8)   0.1098   0.0081   0.2832 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/latch/Q (CKLNQD8)   0.1072   0.1685   0.4517 r
+  cordic_driver_0/lfsr_0/clk_gate_r_lfsr_data_reg/ENCLK (SNPS_CLOCK_GATE_HIGH_lfsr_NUM_BITS49_0)   0.1072   0.0000   0.4517 r
+  cordic_driver_0/lfsr_0/r_lfsr_data_reg_4_/CP (DFCSNQD1)   0.1078   0.0019   0.4536 r
+  ------------------------------------------------------------------------------------
+  total startpoint clock latency                                     0.4536
+
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0340    0.0340 r
+  U171/A2 (AN2D0)                                  0.0887    0.0004    0.0344 r
+  U171/Z (AN2D0)                                   0.0926    0.0875    0.1219 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1219 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.0782    0.2001 r
+  cordic_driver_0/i_clk (pseudo_rand_num_gen_DATA_WIDTH49)   0.1074   0.0000   0.2001 r
+  cordic_driver_0/r_state_reg_0_/CP (DFCNQD2)      0.1095    0.0032    0.2033 r
+  ------------------------------------------------------------------------------------
+  total endpoint clock latency                                       0.2033
+
+  ------------------------------------------------------------------------------------
+  startpoint clock latency                                           0.4536
+  endpoint clock latency                                             -0.2033
+  clock reconvergence pessimism                                      -0.0750
+  ------------------------------------------------------------------------------------
+  skew                                                               0.1753
+1

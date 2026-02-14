@@ -1,0 +1,152 @@
+module test_scan
+
+output [3:0] scan_clk_sel
+output [3:0] scan_clk_out_sel
+output scan_clk_out_en
+output scan_ro0_en
+output [3:0] scan_ro0_s
+output [1:0] scan_ro0_fine
+output scan_ro1_en
+output [3:0] scan_ro1_s
+output [1:0] scan_ro1_fine
+output scan_test_wb_sel
+output [31:0] scan_wb_data_o 
+output [31:0] scan_wb_addr_i 
+output scan_wb_we
+input [31:0] scan_wb_data_i
+output [3:0] scan_tiles_block_sel
+output scan_tiles_mux_selctl
+output scan_tiles_cordic_en
+output scan_tiles_cordic_clk_en
+output [1:0] scan_tiles_input_mux
+output [1:0] scan_tiles_mode
+output [2:0] scan_tiles_bypass
+output [17:0] scan_cordic_init_x 
+output [17:0] scan_cordic_init_y 
+output [17:0] scan_cordic_init_z 
+output scan_cordic_init_func
+input [17:0] scan_cordic_out_x
+input [17:0] scan_cordic_out_y
+input [17:0] scan_cordic_out_z
+output [48:0] scan_tiles_stop_code
+output dll0_closed_loop_en
+output [59:0] dll0_open_loop_ctl
+output dll0_cpol_ctl
+output [9:0] tile_lvl_en
+output dll0_bypass
+input [59:0] dll0_scan_register
+input dll0_stable
+input dll0_lagging
+input dll0_leading
+output         mem0_fifo_unused_i_WENB 
+output  [55:0] mem0_fifo_unused_i_DB   
+output  [2:0]  mem0_fifo_unused_i_EMAA 
+output  [2:0]  mem0_fifo_unused_i_EMAB 
+output         mem0_fifo_unused_i_TENA 
+output         mem0_fifo_unused_i_BENA 
+output         mem0_fifo_unused_i_TCENA
+output         mem0_fifo_unused_i_TWENA
+output  [8:0]  mem0_fifo_unused_i_TAA  
+output  [55:0] mem0_fifo_unused_i_TDA  
+output  [55:0] mem0_fifo_unused_i_TQA  
+output         mem0_fifo_unused_i_TENB 
+output         mem0_fifo_unused_i_BENB 
+output         mem0_fifo_unused_i_TCENB
+output         mem0_fifo_unused_i_TWENB
+output  [8:0]  mem0_fifo_unused_i_TAB  
+output  [55:0] mem0_fifo_unused_i_TDB  
+output  [55:0] mem0_fifo_unused_i_TQB  
+output         mem0_fifo_unused_i_RETN 
+input        mem0_fifo_unused_o_CENYA 
+input        mem0_fifo_unused_o_WENYA 
+input [8:0]  mem0_fifo_unused_o_AYA   
+input [55:0] mem0_fifo_unused_o_DYA   
+input        mem0_fifo_unused_o_CENYB 
+input        mem0_fifo_unused_o_WENYB 
+input [8:0]  mem0_fifo_unused_o_AYB   
+input [55:0] mem0_fifo_unused_o_DYB   
+input [55:0] mem0_fifo_unused_o_QA    
+output         mem1_fifo_unused_i_WENA 
+output [55:0]  mem1_fifo_unused_i_DA   
+output [2:0]   mem1_fifo_unused_i_EMAA 
+output [2:0]   mem1_fifo_unused_i_EMAB 
+output         mem1_fifo_unused_i_TENA 
+output         mem1_fifo_unused_i_BENA 
+output         mem1_fifo_unused_i_TCENA
+output         mem1_fifo_unused_i_TWENA
+output [8:0]   mem1_fifo_unused_i_TAA  
+output [55:0]  mem1_fifo_unused_i_TDA  
+output [55:0]  mem1_fifo_unused_i_TQA  
+output         mem1_fifo_unused_i_TENB 
+output         mem1_fifo_unused_i_BENB 
+output         mem1_fifo_unused_i_TCENB
+output         mem1_fifo_unused_i_TWENB
+output [8:0]   mem1_fifo_unused_i_TAB  
+output [55:0]  mem1_fifo_unused_i_TDB  
+output [55:0]  mem1_fifo_unused_i_TQB  
+output         mem1_fifo_unused_i_RETN 
+input        mem1_fifo_unused_o_CENYA 
+input        mem1_fifo_unused_o_WENYA 
+input [8:0]  mem1_fifo_unused_o_AYA   
+input [55:0] mem1_fifo_unused_o_DYA   
+input        mem1_fifo_unused_o_CENYB 
+input        mem1_fifo_unused_o_WENYB 
+input [8:0]  mem1_fifo_unused_o_AYB   
+input [55:0] mem1_fifo_unused_o_DYB   
+input [55:0] mem1_fifo_unused_o_QB    
+output [31:0]   mem_cpu_unused_i_WENA  
+output [31:0]   mem_cpu_unused_i_DA    
+output [2:0]    mem_cpu_unused_i_EMAA  
+output [2:0]    mem_cpu_unused_i_EMAB  
+output          mem_cpu_unused_i_TENA  
+output          mem_cpu_unused_i_BENA  
+output          mem_cpu_unused_i_TCENA 
+output [31:0]   mem_cpu_unused_i_TWENA 
+output [11:0]   mem_cpu_unused_i_TAA   
+output [31:0]   mem_cpu_unused_i_TDA   
+output [31:0]   mem_cpu_unused_i_TQA   
+output          mem_cpu_unused_i_TENB  
+output          mem_cpu_unused_i_BENB  
+output          mem_cpu_unused_i_TCENB 
+output [31:0]   mem_cpu_unused_i_TWENB 
+output [11:0]   mem_cpu_unused_i_TAB   
+output [31:0]   mem_cpu_unused_i_TDB   
+output [31:0]   mem_cpu_unused_i_TQB   
+output          mem_cpu_unused_i_GWENA 
+output          mem_cpu_unused_i_TGWENA
+output          mem_cpu_unused_i_TGWENB
+output          mem_cpu_unused_i_RETN  
+input         mem_cpu_unused_o_CENYA  
+input [31:0]  mem_cpu_unused_o_WENYA  
+input [11:0]  mem_cpu_unused_o_AYA    
+input [31:0]  mem_cpu_unused_o_DYA    
+input         mem_cpu_unused_o_CENYB  
+input [31:0]  mem_cpu_unused_o_WENYB  
+input [11:0]  mem_cpu_unused_o_AYB    
+input [31:0]  mem_cpu_unused_o_DYB    
+input         mem_cpu_unused_o_GWENYA 
+input         mem_cpu_unused_o_GWENYB 
+output       scan_ro0_syn_en
+output [3:0] scan_ro0_syn_fine
+output [2:0] scan_ro0_syn_div
+output       scan_ro1_syn_en
+output [3:0] scan_ro1_syn_fine
+output [2:0] scan_ro1_syn_div
+output [1:0] scan_clk_sel_syn
+input dll0_scan_cpol
+output dll0_scan_cpol_bypass
+output  scan_sa_start_multiplication
+output  scan_sa_clk_enb
+output  scan_sa_mode_scan
+output  scan_sa_weight_transferring_in_scan
+output  scan_sa_data_in_bypass
+output  scan_sa_ctrl_bypass
+output  scan_sa_core_bypass
+output  scan_sa_monitor_bypass
+output  [63:0] scan_sa_activation_in_flat
+output  [511:0] scan_sa_weight_in_flat
+output  [63:0] scan_sa_acc_in_flat
+output  [127:0] scan_sa_i_stop_code
+input [63:0] scan_sa_out_write_data_flat
+input [63:0] scan_sa_weight_out_scan_flat
+input [63:0] scan_sa_act_out_scan_flat

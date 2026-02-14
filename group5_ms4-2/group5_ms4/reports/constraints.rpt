@@ -1,0 +1,77 @@
+****************************************
+Report : constraint
+        -verbose
+        -all_violators
+Design : cordic_wrapper_5
+Version: W-2024.09
+Date   : Wed Nov 13 13:07:50 2024
+****************************************
+
+   late_timing
+   -----------
+
+Warning: Scenario func1_bc is not configured for setup analysis: skipping. (UIC-058)
+Information: Timer using 'CRPR'. (TIM-050)
+No paths.
+
+   early_timing
+   -----------
+
+Warning: Scenario func1_wc is not configured for hold analysis: skipping. (UIC-058)
+Information: Timer using 'CRPR'. (TIM-050)
+No paths.
+
+   Mode: func1 Corner: bc
+   Scenario: func1_bc
+  ---------------------------------------------------------------------------
+   Number of max_transition violation(s): 0
+
+   Mode: func1 Corner: wc
+   Scenario: func1_wc
+  ---------------------------------------------------------------------------
+   Number of max_transition violation(s): 0
+
+   Mode: func1 Corner: bc
+   Scenario: func1_bc
+    Net: cordic_top_5/genblk1_3__stage/n263
+    max_capacitance        0.01
+  - Capacitance            0.01
+  --------------------------------
+    Slack                  0.00 (MET)
+
+
+  ---------------------------------------------------------------------------
+   Number of max_capacitance violation(s): 0
+
+   Mode: func1 Corner: wc
+   Scenario: func1_wc
+    Net: cordic_top_5/genblk1_3__stage/n263
+    max_capacitance        0.01
+  - Capacitance            0.00
+  --------------------------------
+    Slack                  0.00 (MET)
+
+
+  ---------------------------------------------------------------------------
+   Number of max_capacitance violation(s): 0
+
+
+   Mode: func1 Corner: bc
+   Scenario: func1_bc
+  ---------------------------------------------------------------------------
+   Number of min_capacitance violation(s): 0
+
+  Mode: func1
+  Corner: bc
+  Scenario: func1_bc
+
+  ---------------------------------------------------------------------------
+   Number of min_pulse_width violation(s): 0
+  Mode: func1
+  Corner: wc
+  Scenario: func1_wc
+
+  ---------------------------------------------------------------------------
+   Number of min_pulse_width violation(s): 0
+   Total number of violation(s): 0
+1

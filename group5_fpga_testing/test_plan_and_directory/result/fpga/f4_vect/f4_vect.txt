@@ -1,0 +1,40 @@
+Inputs:
+Mode: 1'b1
+x: 18'h16a1
+y: 18'h16a1
+z: 18'h0
+Outputs:
+x: 18'h201f
+y: 18'h3ffff
+z: 18'h1923
+
+Inputs:
+Mode: 1'b1
+x: 18'he95f
+y: 18'h16a1
+z: 18'h0
+Outputs:
+x: 18'h201f
+y: 18'h3ffff
+z: 18'h4b67
+
+Inputs:
+Mode: 1'b1
+x: 18'he95f
+y: 18'he95f
+z: 18'h0
+Outputs:
+x: 18'h201f
+y: 18'h3ffff
+z: 18'h7dab
+
+Inputs:
+Mode: 1'b1
+x: 18'h16a1
+y: 18'he95f
+z: 18'h0
+Outputs:
+x: 18'h201f
+y: 18'h3ffff
+z: 18'hafef
+

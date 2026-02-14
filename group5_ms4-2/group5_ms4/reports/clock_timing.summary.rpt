@@ -1,0 +1,41 @@
+****************************************
+Report : clock timing
+        -type summary
+Design : cordic_wrapper_5
+Version: W-2024.09
+Date   : Wed Nov 13 13:06:31 2024
+****************************************
+Information: Timer using 'CRPR'. (TIM-050)
+
+  Mode: func1
+  Clock: clk
+                                                                                 Corner
+---------------------------------------------------------------------------------------------------
+  Maximum setup launch latency:
+      cordic_top_5/scale_flop_reg_0__x__11_/CP               0.5146       rp-+         wc
+
+  Minimum setup capture latency:
+      async_rst_0/rff1_reg/CP                                0.1208       rp-+         bc
+
+  Minimum hold launch latency:
+      async_rst_0/rff1_reg/CP                                0.1208       rp-+         bc
+
+  Maximum hold capture latency:
+      cordic_top_5/scale_flop_reg_0__x__11_/CP               0.5146       rp-+         wc
+
+  Maximum active transition:
+      cordic_top_5/cordic_flop_reg_13__x__11_/CP             0.1843       rp-+         wc
+
+  Minimum active transition:
+      cordic_top_5/cordic_flop_reg_2__x__11_/CP              0.0505       rp-+         bc
+
+  Maximum setup skew:
+      cordic_driver_0/lfsr_0/r_lfsr_data_reg_2_/CP                        rp-+         wc
+      cordic_driver_0/r_state_reg_0_/CP                      0.1754       rp-+         wc
+
+  Maximum hold skew:
+      async_rst_0/rst_reg/CP                                              rp-+         wc
+      cordic_top_5/scale_flop_reg_0__x__11_/CP               0.2366       rp-+         wc
+
+
+1

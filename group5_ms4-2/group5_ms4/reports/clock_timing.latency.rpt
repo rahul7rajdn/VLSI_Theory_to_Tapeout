@@ -1,0 +1,227 @@
+****************************************
+Report : clock timing
+        -type latency
+        -verbose
+        -launch
+        -nworst 10
+        -setup
+Design : cordic_wrapper_5
+Version: W-2024.09
+Date   : Wed Nov 13 13:06:31 2024
+****************************************
+Information: Timer using 'CRPR'. (TIM-050)
+
+  Mode: func1
+  Clock: clk
+
+  Endpoint: cordic_top_5/scale_flop_reg_0__x_out__13_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_top_5/i_clk (cordic_top_5_NUM_MICRO_ROTATION12)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/CLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/CP (CKLNQD1)   0.1113   0.0150   0.2900 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/Q (CKLNQD1)   0.0658   0.1102   0.4003 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/ENCLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.0658   0.0000   0.4003 r
+  cordic_top_5/ZCTSBUF_1992_206/I (CKBD6)          0.0658    0.0001    0.4004 r
+  cordic_top_5/ZCTSBUF_1992_206/Z (CKBD6)          0.1059    0.1081    0.5084 r
+  cordic_top_5/scale_flop_reg_0__x_out__13_/CP (DFQD1)   0.1063   0.0062   0.5146 r
+  ------------------------------------------------------------------------------------
+  total clock latency                                                0.5146
+
+  Endpoint: cordic_top_5/scale_flop_reg_0__x_out__11_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_top_5/i_clk (cordic_top_5_NUM_MICRO_ROTATION12)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/CLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/CP (CKLNQD1)   0.1113   0.0150   0.2900 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/Q (CKLNQD1)   0.0658   0.1102   0.4003 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/ENCLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.0658   0.0000   0.4003 r
+  cordic_top_5/ZCTSBUF_1992_206/I (CKBD6)          0.0658    0.0001    0.4004 r
+  cordic_top_5/ZCTSBUF_1992_206/Z (CKBD6)          0.1059    0.1081    0.5084 r
+  cordic_top_5/scale_flop_reg_0__x_out__11_/CP (DFQD1)   0.1063   0.0062   0.5146 r
+  ------------------------------------------------------------------------------------
+  total clock latency                                                0.5146
+
+  Endpoint: cordic_top_5/scale_flop_reg_0__x_out__9_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_top_5/i_clk (cordic_top_5_NUM_MICRO_ROTATION12)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/CLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/CP (CKLNQD1)   0.1113   0.0150   0.2900 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/Q (CKLNQD1)   0.0658   0.1102   0.4003 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/ENCLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.0658   0.0000   0.4003 r
+  cordic_top_5/ZCTSBUF_1992_206/I (CKBD6)          0.0658    0.0001    0.4004 r
+  cordic_top_5/ZCTSBUF_1992_206/Z (CKBD6)          0.1059    0.1081    0.5084 r
+  cordic_top_5/scale_flop_reg_0__x_out__9_/CP (DFQD1)   0.1063   0.0062   0.5146 r
+  ------------------------------------------------------------------------------------
+  total clock latency                                                0.5146
+
+  Endpoint: cordic_top_5/scale_flop_reg_0__x__11_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_top_5/i_clk (cordic_top_5_NUM_MICRO_ROTATION12)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/CLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/CP (CKLNQD1)   0.1113   0.0150   0.2900 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/Q (CKLNQD1)   0.0658   0.1102   0.4003 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/ENCLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.0658   0.0000   0.4003 r
+  cordic_top_5/ZCTSBUF_1992_206/I (CKBD6)          0.0658    0.0001    0.4004 r
+  cordic_top_5/ZCTSBUF_1992_206/Z (CKBD6)          0.1059    0.1081    0.5084 r
+  cordic_top_5/scale_flop_reg_0__x__11_/CP (DFQD1)   0.1063   0.0062   0.5146 r
+  ------------------------------------------------------------------------------------
+  total clock latency                                                0.5146
+
+  Endpoint: cordic_top_5/scale_flop_reg_0__x_out__0_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_top_5/i_clk (cordic_top_5_NUM_MICRO_ROTATION12)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/CLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/CP (CKLNQD1)   0.1113   0.0150   0.2900 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/Q (CKLNQD1)   0.0658   0.1102   0.4003 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/ENCLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.0658   0.0000   0.4003 r
+  cordic_top_5/ZCTSBUF_1992_206/I (CKBD6)          0.0658    0.0001    0.4004 r
+  cordic_top_5/ZCTSBUF_1992_206/Z (CKBD6)          0.1059    0.1081    0.5084 r
+  cordic_top_5/scale_flop_reg_0__x_out__0_/CP (DFQD1)   0.1063   0.0062   0.5146 r
+  ------------------------------------------------------------------------------------
+  total clock latency                                                0.5146
+
+  Endpoint: cordic_top_5/scale_flop_reg_0__x__9_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_top_5/i_clk (cordic_top_5_NUM_MICRO_ROTATION12)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/CLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/CP (CKLNQD1)   0.1113   0.0150   0.2900 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/Q (CKLNQD1)   0.0658   0.1102   0.4003 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/ENCLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.0658   0.0000   0.4003 r
+  cordic_top_5/ZCTSBUF_1992_206/I (CKBD6)          0.0658    0.0001    0.4004 r
+  cordic_top_5/ZCTSBUF_1992_206/Z (CKBD6)          0.1059    0.1081    0.5084 r
+  cordic_top_5/scale_flop_reg_0__x__9_/CP (DFQD1)   0.1063   0.0062    0.5146 r
+  ------------------------------------------------------------------------------------
+  total clock latency                                                0.5146
+
+  Endpoint: cordic_top_5/scale_flop_reg_0__x__8_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_top_5/i_clk (cordic_top_5_NUM_MICRO_ROTATION12)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/CLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/CP (CKLNQD1)   0.1113   0.0150   0.2900 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/Q (CKLNQD1)   0.0658   0.1102   0.4003 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/ENCLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.0658   0.0000   0.4003 r
+  cordic_top_5/ZCTSBUF_1992_206/I (CKBD6)          0.0658    0.0001    0.4004 r
+  cordic_top_5/ZCTSBUF_1992_206/Z (CKBD6)          0.1059    0.1081    0.5084 r
+  cordic_top_5/scale_flop_reg_0__x__8_/CP (DFQD1)   0.1063   0.0062    0.5146 r
+  ------------------------------------------------------------------------------------
+  total clock latency                                                0.5146
+
+  Endpoint: cordic_top_5/scale_flop_reg_0__x__7_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_top_5/i_clk (cordic_top_5_NUM_MICRO_ROTATION12)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/CLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/CP (CKLNQD1)   0.1113   0.0150   0.2900 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/Q (CKLNQD1)   0.0658   0.1102   0.4003 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/ENCLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.0658   0.0000   0.4003 r
+  cordic_top_5/ZCTSBUF_1992_206/I (CKBD6)          0.0658    0.0001    0.4004 r
+  cordic_top_5/ZCTSBUF_1992_206/Z (CKBD6)          0.1059    0.1081    0.5084 r
+  cordic_top_5/scale_flop_reg_0__x__7_/CP (DFQD1)   0.1063   0.0062    0.5146 r
+  ------------------------------------------------------------------------------------
+  total clock latency                                                0.5146
+
+  Endpoint: cordic_top_5/scale_flop_reg_0__x__4_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_top_5/i_clk (cordic_top_5_NUM_MICRO_ROTATION12)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/CLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/CP (CKLNQD1)   0.1113   0.0150   0.2900 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/Q (CKLNQD1)   0.0658   0.1102   0.4003 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/ENCLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.0658   0.0000   0.4003 r
+  cordic_top_5/ZCTSBUF_1992_206/I (CKBD6)          0.0658    0.0001    0.4004 r
+  cordic_top_5/ZCTSBUF_1992_206/Z (CKBD6)          0.1059    0.1081    0.5084 r
+  cordic_top_5/scale_flop_reg_0__x__4_/CP (DFQD1)   0.1063   0.0062    0.5146 r
+  ------------------------------------------------------------------------------------
+  total clock latency                                                0.5146
+
+  Endpoint: cordic_top_5/scale_flop_reg_0__x__3_/CP (rising edge-triggered flip-flop) (corner: wc)
+
+  Point                                           Trans      Incr       Path  
+  ------------------------------------------------------------------------------------
+  source latency                                             0.0000    0.0000
+  i_clk (in)                                       0.0887    0.0467    0.0467 r
+  U171/A2 (AN2D0)                                  0.0887    0.0006    0.0473 r
+  U171/Z (AN2D0)                                   0.0926    0.1203    0.1676 r
+  ZCTSBUF_2450_209/I (CKBD16)                      0.0926    0.0000    0.1676 r
+  ZCTSBUF_2450_209/Z (CKBD16)                      0.1074    0.1075    0.2751 r
+  cordic_top_5/i_clk (cordic_top_5_NUM_MICRO_ROTATION12)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/CLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.1074   0.0000   0.2751 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/CP (CKLNQD1)   0.1113   0.0150   0.2900 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/latch/Q (CKLNQD1)   0.0658   0.1102   0.4003 r
+  cordic_top_5/clk_gate_scale_flop_reg_0__y_out_/ENCLK (SNPS_CLOCK_GATE_HIGH_cordic_top_5_NUM_MICRO_ROTATION12_0)   0.0658   0.0000   0.4003 r
+  cordic_top_5/ZCTSBUF_1992_206/I (CKBD6)          0.0658    0.0001    0.4004 r
+  cordic_top_5/ZCTSBUF_1992_206/Z (CKBD6)          0.1059    0.1081    0.5084 r
+  cordic_top_5/scale_flop_reg_0__x__3_/CP (DFQD1)   0.1063   0.0062    0.5146 r
+  ------------------------------------------------------------------------------------
+  total clock latency                                                0.5146
+
+1
