@@ -1,0 +1,6 @@
+#Design files
+fsm.sv
+
+#Testbench file
+./tb_fsm.sv
+

@@ -1,0 +1,64 @@
+TOPLEVEL= fsm
+SRC_VERILOG=../../src/verilog
+SRC_FOLDER= $(SRC_VERILOG)
+
+.DEFAULT_GOAL := vcs
+
+# Move all the verilog files from the source directory over to this simulation directory.
+# You can do this to automatically force creation of a soft link (remember the exec command?) to your sim directory 
+# This way all the files will appear to be local, though they're just links to the actual src repository of code.'
+link_src:
+	find $(SRC_FOLDER) -name '*.v' -exec ln -s -f {} ';'
+	find $(SRC_FOLDER) -name '*.include' -exec ln -s -f {} ';'
+	find $(SRC_FOLDER) -name '*.sv' -exec ln -s -f {} ';'
+	find $(SRC_FOLDER) -name '*.svh' -exec ln -s -f {} ';'
+
+#This is the command (vcs) for the digital simulator. It has a LOT of switches (which even we don't remember)
+#Still, very useful to keep an eye out for a few.
+# -f points to the file list of all verilog files to be compiled
+#  -R runs the sim for you after compilation automatically
+#  -sverilog switch tells the tool that the verilog file being compiled will use sverilog features
+#  +define+<defined values>
+#  -lca -kdb are options required for using Verdi
+vcs:$(TOPLEVEL).include
+	vcs -f $(TOPLEVEL).include +v2k -R +lint=all -sverilog -full64 \
+		-timescale=1ns/10ps -debug_access+all -debug_region+cell+encrypt \
+		-debug_access -l $(TOPLEVEL).log +define+SIM=1+SDF=0 \
+		-lca -kdb 
+
+wipe: clean
+	rm -rf $(TOPLEVEL).include
+	rm -rf alib-52
+	rm -rf $(TOPLEVEL)
+	rm -rf simv.daidir
+	rm -rf DVEfiles
+	rm -rf *.log
+	rm -rf vcdplus.vpd
+	rm -rf ucli.key
+	rm -rf default.svf
+	rm -rf simv
+	rm -rf *.sv *.v *.svh
+	rm -rf csrc
+	rm -rf novas*
+	rm -rf verdi_config_file
+	rm -rf verdiLog
+	rm -rf *.fsdb
+
+clean:
+	rm -rf DVEfiles
+	rm -rf *.log
+	rm -rf vcdplus.vpd
+	rm -rf ucli.key
+	rm -rf alib-52
+	rm -rf $(TOPLEVEL)
+	rm -rf simv.daidir
+	rm -rf csrc
+	rm -rf simv
+	rm -rf novas*
+	rm -rf verdi_config_file
+	rm -rf verdiLog
+	rm -rf *.fsdb
+	rm -rf *.vdb
+	rm -rf vdCovLog
+	rm -rf .fsm.sch.verilog.xml
+	rm -rf vdCov.conf

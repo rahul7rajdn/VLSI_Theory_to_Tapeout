@@ -1,0 +1,7 @@
+./fsm_pkg.sv
+./fsm.sv 
+./fsm_if.sv
+./fsm_driver.sv
+./fsm_monitor.sv
+./tb_fsm_traditional.sv
+#./tb_fsm_extended.sv

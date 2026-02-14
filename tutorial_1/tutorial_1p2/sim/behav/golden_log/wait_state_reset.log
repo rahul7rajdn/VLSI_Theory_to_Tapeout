@@ -1,0 +1,7 @@
+time=    0, State=RESET, rst_i=1, go_i=0, wb_i=0, rd_o=0, ds_o=0 
+time=  108, State=RESET, rst_i=0, go_i=0, wb_i=0, rd_o=0, ds_o=0 
+time=  118, State=RESET, rst_i=0, go_i=1, wb_i=0, rd_o=0, ds_o=0 
+time=  128, State=READ, rst_i=0, go_i=0, wb_i=0, rd_o=1, ds_o=0 
+time=  138, State=RESET, rst_i=1, go_i=0, wb_i=0, rd_o=0, ds_o=0 
+time=  148, State=RESET, rst_i=0, go_i=0, wb_i=0, rd_o=0, ds_o=0 
+time=  248, State=RESET, rst_i=1, go_i=0, wb_i=0, rd_o=0, ds_o=0 
