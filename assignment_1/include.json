@@ -1,0 +1,16 @@
+{
+
+    "student_info": {
+        "name": "testStudent",
+        "GTID": "12345678",
+        "email": "test@gatech.edu",
+        "top_level_module": "gcd",
+        "design_files": [
+            "gcd.sv"
+        ],
+        "testbench_files": [
+            "tb_gcd.sv",
+            "task.sv"
+        ]
+    }
+}
